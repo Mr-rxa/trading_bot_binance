@@ -35,7 +35,7 @@ trading_bot/
 ### 2. Clone & install dependencies
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/Mr-rxa/trading_bot_binance.git
 cd trading_bot
 
 python -m venv .venv
